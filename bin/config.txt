@@ -1,0 +1,7 @@
+Command: ../tests/test7.fs
+Host: 0.0.0.0
+Port: 2222
+Host key (RSA): ssh_host_rsa_key
+Host key (ED25519): ssh_host_ed25519_key
+Host key (ECDSA): ssh_host_ecdsa_key
+

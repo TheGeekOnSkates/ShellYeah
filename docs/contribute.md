@@ -1,0 +1,9 @@
+# Contributors welcome
+
+Normally, I don't do GitHub.  It's been ages since I've used it, and this is intentional.  I'm not a fan of Big Tech in general, to say nothing of their politics, and it's been a long time since I've coded anything worth open-sourcing.  But I posted this here for two reasons:
+
+1. A lot of the code was [AI-generated](https://copilot.microsoft.com/shares/udPXFzCtBdk4isNfGuHyj), and then reviewed by me.  But because the AI I used was co-pilot, I figured it got most of the code from GitHub anyway.  With the help of AI, I did in a few nights something I've been trying to figure out for years.  But I can't really take credit for that.  The awesome humans whose code was the AI's training data are the once who deserve a high-5 for this project.
+2. In the AI chat, I spent several nights correcting its mistakes, asking it about return values and getting it to do basic error-checks.  And I've been compiling with all warnings on and all warnings treated as errors.  So I know it follows general programming best practices....... buuuuut my understanding of how it actually works is very basic.  But like it or not, GitHub is where a lot of other coders post their stuff, so this was a good place to share it.  I invite you to clone it, fork it, do whatever you like with it.  I won't promise to accept change requests - I did this after-hours, and my after-hours time is precious - but the code is yours to do with as you please.
+
+I would *love* for one of you who really knows networking inside-out-and-backwards to go nuts with this.  The simplicity of this is so awesome... but of course I do question whether it opens the door for hackers.  AI insists it does not - and I think it's right, cuz what I did here follows the same strategy as SSH Tron (which has been rock-solid for years despite being anonymous).  But I don't know because I don't know much about how SSH works deep under the hood.  So if you do, please feel free to improve it.
+

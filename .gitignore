@@ -1,0 +1,10 @@
+# The original working proof-of-concept was like 99% AI-generated.
+# It worked, but lacked comments explaining stuff, and essential
+# error-checks and NULL-checks and stuff like that.
+original
+
+# Ignore logs
+bin/log.txt
+
+# And my personal host keys
+bin/ssh_host_*_key

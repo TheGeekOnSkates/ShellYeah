@@ -1,0 +1,7 @@
+# Wish list
+
+1. I'd like to add support for public key authentication.  The AI just couldn't get it right.  Not with my warnings-as-errors settings.  It just kept going back to this deprecated API... but for games, obviously, that's not really necessary.  And for other apps, locking it down a bit more would be as easy as "paste the contents of your 2 KB text file here" lol.  Obviously not as advanced as key-based encryption, but still way harder to brute-force than a simple password.  But obviously, all the not-game uses I have for this are only on my local network anyway.  So, it's a wish list item.  And keeping track of all the keys is another issue, one that would probably be different from app to app... idk.  Just a thought.
+2. More realistically for a networking noob like me, I'd like to add an echo option.  With that one option, any command-line app - even the ones that use fgets - would work just fine.
+3. I'd like to add tests in more languages.  C++ would be easy but redundant.  I haven't done Java or C# in ages, but I bet I could get those working.  And if I get #2 done, I could see adding Lua, Bash, a BASIC, etc.
+4. And of course, this would be outside the scope of Shell Yeah, but eventually I'd like to learn about custom SSH *clients*.  I could see coding one that uses a library like MiniAudio to add sound, or SQLite to cache stuff on the client side, etc... but I'm sure that's already been done.  Shoot, that's probably doable in a scripting language.  :-)
+
